@@ -13,4 +13,4 @@ IMPORTANT: your live store still runs theme v2. Upload nova-1-theme-v13.zip
   DESIGN.md                 Design rules and full changelog.
   design-system/, screenshots/
 
-مهم: ستاسو پلورنځی لا هم د تیم v2 نسخه کاروي. nova-1-theme-v13.zip پورته کړئ، وګورئ، بیا یې خپور کړئ.
+مهم: ستاسو پلورنځی لا هم د تیم v2 نسخه کاروي. nova-1پورته کړئ، وګورئ، بیا یې خپور کړئ.
